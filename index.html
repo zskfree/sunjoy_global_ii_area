@@ -1,0 +1,1533 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>永明万年青·星河尊享 II 利益演示与客户优惠核对版</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700;900&display=swap');
+        body {
+            font-family: 'Noto Sans SC', sans-serif;
+            background-color: #030712;
+            color: #f3f4f6;
+        }
+        /* 定制滚动条 */
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0b1329;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #1e293b;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #334155;
+        }
+        /* 玻璃面板 */
+        .glass-card {
+            background: rgba(15, 23, 42, 0.65);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 215, 0, 0.08);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+        }
+        .text-gold {
+            color: #fbbf24;
+        }
+        .bg-gold-gradient {
+            background: linear-gradient(135deg, #f59e0b 0%, #fbbf24 100%);
+        }
+        .border-gold {
+            border-color: rgba(251, 191, 36, 0.3);
+        }
+    </style>
+</head>
+<body class="min-h-screen pb-12 overflow-x-hidden">
+
+    <!-- 顶部导航栏 / 页眉 -->
+    <header class="border-b border-slate-800 bg-slate-950/80 sticky top-0 z-50 backdrop-blur-md">
+        <div class="max-w-7xl mx-auto px-4 py-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-4">
+            <div class="flex items-center gap-3">
+                <div class="h-10 w-10 rounded-lg bg-gold-gradient flex items-center justify-center shadow-lg shadow-amber-500/10">
+                    <svg class="h-6 w-6 text-slate-950" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
+                    </svg>
+                </div>
+                <div>
+                    <h1 class="text-lg font-bold text-white tracking-wide">万年青·星河尊享 II (SunJoy Global II)</h1>
+                    <p class="text-xs text-slate-400">香港永明金融分红储蓄险利益演示、客户优惠测算与风险说明</p>
+                </div>
+            </div>
+            <div class="flex items-center gap-2 bg-slate-900/90 rounded-full px-3 py-1.5 border border-slate-800 text-xs text-slate-300">
+                <span class="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse"></span>
+                模拟配置：2年交费 · 每年15万美元 · 总保费30万美元
+            </div>
+        </div>
+    </header>
+
+    <!-- 主体容器 -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 space-y-6">
+
+        <section class="glass-card rounded-2xl p-4 border-amber-500/20 text-xs text-slate-300 leading-relaxed">
+            <p><strong class="text-amber-400">数据口径说明：</strong>本页已按用户提供图片中的 1–90 年利益演示表逐年校正，不再使用线性插值估算。图表中的“预期退保总价值”包含非保证归原红利及非保证终期红利；“保证现金价值”不等同于无风险投资收益，仍需结合保险公司履约能力、汇率、美元通胀及人民币真实购买力风险理解。页面中的 IRR 与金额均为美元名义口径，不代表扣除通胀与汇率后的真实收益。</p>
+        </section>
+
+
+
+        <!-- 2026 Q2 客户优惠测算 -->
+        <section class="glass-card rounded-3xl p-6 border-amber-500/20">
+            <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-3 mb-5">
+                <div>
+                    <h2 class="text-xl font-bold text-white flex items-center gap-2">
+                        <span class="w-1 h-6 bg-amber-500 rounded-full"></span>
+                        2026年第二季客户优惠测算
+                    </h2>
+                    <p class="text-xs text-slate-400 mt-1">
+                        依据《2026年第二季客户优惠》中“万年青·星河尊享保险计划 II”的基本回赠与永续优惠测算；以下默认美元保单、使用电子保单及电子通知服务、并于缮发保单时预缴全数保费。未计任何预缴保费征费。
+                    </p>
+                </div>
+                <div class="text-xs text-slate-400 border border-slate-800 rounded-full px-3 py-1.5 bg-slate-950/60">
+                    推广期：2026-04-01 至 2026-05-31｜保单须于 2026-06-30 或之前缮发
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+                <!-- 2年缴优惠 -->
+                <div class="bg-slate-950/50 rounded-2xl p-5 border border-amber-500/20">
+                    <div class="flex items-center justify-between gap-3 mb-4">
+                        <div>
+                            <p class="text-xs text-slate-400">方案 A</p>
+                            <h3 class="text-lg font-bold text-amber-400">2年缴 · 总保费 $300,000</h3>
+                        </div>
+                        <span class="text-[11px] px-2 py-1 rounded-full bg-amber-500/10 text-amber-300 border border-amber-500/20">优惠代码 A0529A</span>
+                    </div>
+
+                    <div class="grid grid-cols-2 gap-3 text-xs mb-4">
+                        <div class="rounded-xl bg-slate-900/70 p-3 border border-slate-800">
+                            <p class="text-slate-500">首年年度化保费</p>
+                            <p class="text-lg font-bold text-white mt-1">$150,000</p>
+                        </div>
+                        <div class="rounded-xl bg-slate-900/70 p-3 border border-slate-800">
+                            <p class="text-slate-500">适用基本回赠档位</p>
+                            <p class="text-lg font-bold text-white mt-1">4.5%</p>
+                        </div>
+                    </div>
+
+                    <div class="space-y-2 text-sm">
+                        <div class="flex justify-between border-b border-slate-800 pb-2">
+                            <span class="text-slate-400">基本回赠</span>
+                            <span class="font-semibold text-white">$6,750</span>
+                        </div>
+                        <div class="flex justify-between border-b border-slate-800 pb-2">
+                            <span class="text-slate-400">保证预缴利息（第1保单年度 5.0%）</span>
+                            <span class="font-semibold text-white">$7,143</span>
+                        </div>
+                        <div class="flex justify-between border-b border-slate-800 pb-2">
+                            <span class="text-slate-400">合计即时扣减</span>
+                            <span class="font-bold text-amber-400">$13,893</span>
+                        </div>
+                        <div class="flex justify-between border-b border-slate-800 pb-2">
+                            <span class="text-slate-400">实际应缴总额（约）</span>
+                            <span class="font-bold text-emerald-400">$286,107</span>
+                        </div>
+                    </div>
+
+                    <div class="mt-4 text-xs text-slate-400 leading-relaxed bg-slate-900/50 p-3 rounded-xl border border-slate-800">
+                        计算口径：第2年保费 $150,000 需要预留 $142,857（$150,000 ÷ 1.05），一年后以 5.0% 预缴息滚存为 $150,000；因此保证预缴利息约 $7,143。合计优惠约等于首年年度化保费的 <span class="text-amber-400 font-semibold">9.26%</span>，约等于总保费的 <span class="text-amber-400 font-semibold">4.63%</span>。
+                    </div>
+                </div>
+
+                <!-- 5年缴优惠 -->
+                <div class="bg-slate-950/50 rounded-2xl p-5 border border-emerald-500/20">
+                    <div class="flex items-center justify-between gap-3 mb-4">
+                        <div>
+                            <p class="text-xs text-slate-400">方案 B</p>
+                            <h3 class="text-lg font-bold text-emerald-400">5年缴 · 总保费 $300,000</h3>
+                        </div>
+                        <span class="text-[11px] px-2 py-1 rounded-full bg-emerald-500/10 text-emerald-300 border border-emerald-500/20">优惠代码 A0530A</span>
+                    </div>
+
+                    <div class="grid grid-cols-2 gap-3 text-xs mb-4">
+                        <div class="rounded-xl bg-slate-900/70 p-3 border border-slate-800">
+                            <p class="text-slate-500">首年年度化保费</p>
+                            <p class="text-lg font-bold text-white mt-1">$60,000</p>
+                        </div>
+                        <div class="rounded-xl bg-slate-900/70 p-3 border border-slate-800">
+                            <p class="text-slate-500">适用基本回赠档位</p>
+                            <p class="text-lg font-bold text-white mt-1">23%</p>
+                        </div>
+                    </div>
+
+                    <div class="space-y-2 text-sm">
+                        <div class="flex justify-between border-b border-slate-800 pb-2">
+                            <span class="text-slate-400">基本回赠</span>
+                            <span class="font-semibold text-white">$13,800</span>
+                        </div>
+                        <div class="flex justify-between border-b border-slate-800 pb-2">
+                            <span class="text-slate-400">保证预缴利息总额（5.0% + 4.3%×3年）</span>
+                            <span class="font-semibold text-white">$25,179</span>
+                        </div>
+                        <div class="flex justify-between border-b border-slate-800 pb-2">
+                            <span class="text-slate-400">合计即时扣减</span>
+                            <span class="font-bold text-emerald-400">$38,979</span>
+                        </div>
+                        <div class="flex justify-between border-b border-slate-800 pb-2">
+                            <span class="text-slate-400">实际应缴总额（约）</span>
+                            <span class="font-bold text-emerald-400">$261,021</span>
+                        </div>
+                    </div>
+
+                    <div class="mt-4 text-xs text-slate-400 leading-relaxed bg-slate-900/50 p-3 rounded-xl border border-slate-800">
+                        计算口径：预缴保费额约 $274,821；扣除首期 $60,000 后，保费储蓄基金按第1年 5.0%、第2至第4年 4.3%滚存，以支付后续4期保费。合计优惠约等于首年年度化保费的 <span class="text-emerald-400 font-semibold">64.97%</span>，约等于总保费的 <span class="text-emerald-400 font-semibold">12.99%</span>。注意：这不是“72%”，因为总保费 $300,000 的5年缴对应年缴 $60,000，只落入 $50,000–$99,999 的23%基本回赠档。
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-5 overflow-x-auto rounded-xl border border-slate-800 bg-slate-950/40">
+                <table class="min-w-full divide-y divide-slate-800 text-left text-xs text-slate-300">
+                    <thead class="bg-slate-900 text-slate-400">
+                        <tr>
+                            <th class="px-4 py-3">测算项目</th>
+                            <th class="px-4 py-3">2年缴：总保费 $300,000</th>
+                            <th class="px-4 py-3">5年缴：总保费 $300,000</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-800">
+                        <tr>
+                            <td class="px-4 py-3 text-slate-400">年缴保费 / 首年年度化保费</td>
+                            <td class="px-4 py-3">$150,000</td>
+                            <td class="px-4 py-3">$60,000</td>
+                        </tr>
+                        <tr>
+                            <td class="px-4 py-3 text-slate-400">基本回赠比例</td>
+                            <td class="px-4 py-3">4.5%</td>
+                            <td class="px-4 py-3">23%</td>
+                        </tr>
+                        <tr>
+                            <td class="px-4 py-3 text-slate-400">基本回赠金额</td>
+                            <td class="px-4 py-3">$6,750</td>
+                            <td class="px-4 py-3">$13,800</td>
+                        </tr>
+                        <tr>
+                            <td class="px-4 py-3 text-slate-400">保证预缴利息</td>
+                            <td class="px-4 py-3">$7,143</td>
+                            <td class="px-4 py-3">$25,179</td>
+                        </tr>
+                        <tr class="bg-amber-500/5">
+                            <td class="px-4 py-3 text-slate-200 font-semibold">合计可即时扣减</td>
+                            <td class="px-4 py-3 text-amber-400 font-bold">$13,893</td>
+                            <td class="px-4 py-3 text-emerald-400 font-bold">$38,979</td>
+                        </tr>
+                        <tr>
+                            <td class="px-4 py-3 text-slate-400">实际应缴总额（不含预缴保费征费）</td>
+                            <td class="px-4 py-3">$286,107</td>
+                            <td class="px-4 py-3">$261,021</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="mt-4 grid grid-cols-1 md:grid-cols-3 gap-3 text-xs text-slate-400">
+                <div class="rounded-xl p-3 bg-slate-900/50 border border-slate-800">
+                    <p class="font-semibold text-slate-200 mb-1">优惠性质</p>
+                    <p>“基本回赠”降低首期/账户应缴；“保证预缴利息”来自提前缴清后续保费形成的保费储蓄基金，并不是保单红利或投资收益。</p>
+                </div>
+                <div class="rounded-xl p-3 bg-slate-900/50 border border-slate-800">
+                    <p class="font-semibold text-slate-200 mb-1">适用条件</p>
+                    <p>需要在推广期内投保、保单于指定日期前缮发；永续优惠仅适用于美元保单，且需要电子服务与预缴全数保费。</p>
+                </div>
+                <div class="rounded-xl p-3 bg-slate-900/50 border border-slate-800">
+                    <p class="font-semibold text-slate-200 mb-1">风险提示</p>
+                    <p>优惠不应被当作产品长期收益率。若保单短期内终止、退保或调整，相关优惠可能被调整或追回，最终以正式建议书及保单条款为准。</p>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- 快速概览卡片 -->
+        <section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+            <!-- 卡片 1: 总保费 -->
+            <div class="glass-card rounded-2xl p-5 flex flex-col justify-between relative overflow-hidden group">
+                <div class="absolute -right-6 -bottom-6 text-slate-900/20 group-hover:scale-110 transition-transform duration-300">
+                    <svg class="w-24 h-24" fill="currentColor" viewBox="0 0 20 20"><path d="M4 4a2 2 0 00-2 2v1h16V6a2 2 0 00-2-2H4zM18 9H2v5a2 2 0 002 2h12a2 2 0 002-2V9zM4 13a1 1 0 110 2H5a1 1 0 01-1-1zm5-1a1 1 0 100 2h1a1 1 0 100-2H9z"></path></svg>
+                </div>
+                <div>
+                    <p class="text-xs font-medium text-slate-400 tracking-wider">总投入本金</p>
+                    <h3 class="text-2xl font-bold text-white mt-1">$300,000 <span class="text-xs text-slate-400 font-normal">美元</span></h3>
+                </div>
+                <div class="text-xs text-slate-400 mt-4 border-t border-slate-800/80 pt-2 flex justify-between">
+                    <span>第1年: $150,000</span>
+                    <span>第2年: $150,000</span>
+                </div>
+            </div>
+
+            <!-- 卡片 2: 回本时间对比 -->
+            <div class="glass-card rounded-2xl p-5 flex flex-col justify-between relative overflow-hidden group border-amber-500/20">
+                <div class="absolute -right-6 -bottom-6 text-slate-900/20 group-hover:scale-110 transition-transform duration-300">
+                    <svg class="w-24 h-24" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z" clip-rule="evenodd"></path></svg>
+                </div>
+                <div>
+                    <p class="text-xs font-medium text-slate-400 tracking-wider">回本周期对比 (保费返本)</p>
+                    <div class="flex items-baseline gap-2 mt-1">
+                        <span class="text-2xl font-bold text-amber-400">第 6 年</span>
+                        <span class="text-xs text-slate-400">/ 预期</span>
+                    </div>
+                    <div class="flex items-baseline gap-2">
+                        <span class="text-lg font-bold text-teal-400">第 13 年</span>
+                        <span class="text-xs text-slate-400">/ 保证</span>
+                    </div>
+                </div>
+                <div class="text-xs text-amber-500/90 mt-4 border-t border-slate-800/80 pt-2 flex items-center gap-1">
+                    <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" /></svg>
+                    <span>保证现金价值第13年才超过总保费</span>
+                </div>
+            </div>
+
+            <!-- 卡片 3: 第40年高亮对比 -->
+            <div class="glass-card rounded-2xl p-5 flex flex-col justify-between relative overflow-hidden group">
+                <div class="absolute -right-6 -bottom-6 text-slate-900/20 group-hover:scale-110 transition-transform duration-300">
+                    <svg class="w-24 h-24" fill="currentColor" viewBox="0 0 20 20"><path d="M2 10a8 8 0 018-8v8h8a8 8 0 11-16 0z"></path><path d="M12 2.252A8.014 8.014 0 0117.748 8H12V2.252z"></path></svg>
+                </div>
+                <div>
+                    <p class="text-xs font-medium text-slate-400 tracking-wider">第 40 年利益演示对比</p>
+                    <div class="space-y-1 mt-1">
+                        <div class="flex justify-between items-baseline">
+                            <span class="text-xs text-slate-400">预期总值(6.5%):</span>
+                            <span class="text-base font-bold text-amber-400">$3.611M</span>
+                        </div>
+                        <div class="flex justify-between items-baseline">
+                            <span class="text-xs text-slate-400">3%复利基准:</span>
+                            <span class="text-sm font-semibold text-purple-400">$964K</span>
+                        </div>
+                        <div class="flex justify-between items-baseline">
+                            <span class="text-xs text-slate-400">保证总值(0.7%):</span>
+                            <span class="text-sm font-semibold text-teal-400">$392K</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-xs text-slate-500 mt-2 border-t border-slate-800/80 pt-2">
+                    保证现金价值仅占预期退保总价值的 <span class="text-teal-400 font-bold">10.9%</span>
+                </div>
+            </div>
+
+            <!-- 卡片 4: 资产配置比例 -->
+            <div class="glass-card rounded-2xl p-5 flex flex-col justify-between relative overflow-hidden group">
+                <div class="absolute -right-6 -bottom-6 text-slate-900/20 group-hover:scale-110 transition-transform duration-300">
+                    <svg class="w-24 h-24" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M12 2a5 5 0 1010 0 5 5 0 00-10 0zM5 11a5 5 0 1110 0 5 5 0 01-10 0zm-3 7a4 4 0 008 0 4 4 0 00-8 0z" clip-rule="evenodd"></path></svg>
+                </div>
+                <div>
+                    <p class="text-xs font-medium text-slate-400 tracking-wider">永明底层投资策略配置</p>
+                    <div class="mt-2 space-y-1.5">
+                        <div class="flex justify-between text-xs">
+                            <span class="text-slate-400">固定收益资产 (低险债):</span>
+                            <span class="font-bold text-slate-200">25% - 80%</span>
+                        </div>
+                        <div class="w-full bg-slate-850 rounded-full h-1.5">
+                            <div class="bg-blue-500 h-1.5 rounded-full" style="width: 60%"></div>
+                        </div>
+                        <div class="flex justify-between text-xs">
+                            <span class="text-slate-400">非固定收益 (股票/股权):</span>
+                            <span class="font-bold text-amber-400">20% - 75%</span>
+                        </div>
+                        <div class="w-full bg-slate-850 rounded-full h-1.5">
+                            <div class="bg-amber-500 h-1.5 rounded-full" style="width: 40%"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-[10px] text-slate-500 mt-2">
+                    较高非固定收益资产上限是预期收益来源之一，也意味着红利存在波动
+                </div>
+            </div>
+        </section>
+
+        <!-- 交互式分析主面板 -->
+        <section class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+            
+            <!-- 左侧：图表区域 -->
+            <div class="lg:col-span-2 glass-card rounded-3xl p-6 flex flex-col justify-between">
+                <div>
+                    <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 mb-4">
+                        <div>
+                            <h2 class="text-xl font-bold text-white flex items-center gap-2">
+                                <span class="w-1 h-6 bg-amber-500 rounded-full"></span>
+                                长期收益构成堆叠面积图
+                            </h2>
+                            <p class="text-xs text-slate-400 mt-1">用堆叠面积展示保证现金价值、归原红利现价、终期红利现价三部分如何合计为预期退保总价值，并与 3% 复利基准对比</p>
+                        </div>
+                        
+                        <div class="flex flex-wrap gap-2 items-center self-end">
+                            <!-- 新增：对数/线性刻度切换 -->
+                            <div class="flex bg-slate-900 rounded-lg p-1 border border-slate-800 text-xs">
+                                <button id="btn-scale-linear" onclick="setChartScale('linear')" class="px-2.5 py-1.5 rounded-md bg-amber-500 text-slate-950 font-medium transition-all">线性刻度</button>
+                                <button id="btn-scale-log" onclick="setChartScale('logarithmic')" class="px-2.5 py-1.5 rounded-md text-slate-400 hover:text-white transition-colors">对数刻度</button>
+                            </div>
+                            
+                            <!-- 时间周期选择 -->
+                            <div class="flex bg-slate-900 rounded-lg p-1 border border-slate-800 text-xs">
+                                <button id="btn-zoom-10" onclick="setZoomRange(10)" class="px-2.5 py-1.5 rounded-md text-slate-400 hover:text-white transition-colors">10年</button>
+                                <button id="btn-zoom-20" onclick="setZoomRange(20)" class="px-2.5 py-1.5 rounded-md text-slate-400 hover:text-white transition-colors">20年</button>
+                                <button id="btn-zoom-30" onclick="setZoomRange(30)" class="px-2.5 py-1.5 rounded-md text-slate-400 hover:text-white transition-colors">30年</button>
+                                <button id="btn-zoom-60" onclick="setZoomRange(60)" class="px-2.5 py-1.5 rounded-md text-slate-400 hover:text-white transition-colors">60年</button>
+                                <button id="btn-zoom-90" onclick="setZoomRange(90)" class="px-2.5 py-1.5 rounded-md bg-slate-800 text-slate-200 transition-all">完整90年</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 图表画布容器 -->
+                    <div class="relative w-full h-[400px]">
+                        <canvas id="yieldChart"></canvas>
+                    </div>
+                </div>
+
+                <!-- 图例与洞察 -->
+                <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4 border-t border-slate-800/80 pt-4 text-xs">
+                    <div class="flex items-start gap-2">
+                        <span class="w-3 h-3 rounded bg-teal-500 shrink-0 mt-0.5"></span>
+                        <div>
+                            <p class="font-semibold text-slate-200">保证现金价值</p>
+                            <p class="text-[11px] text-slate-400 font-medium">合同保证部分，但不是银行存款本金；第40年约 39.2 万美元。</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-2">
+                        <span class="w-3 h-3 rounded bg-yellow-500 shrink-0 mt-0.5"></span>
+                        <div>
+                            <p class="font-semibold text-slate-200">归原红利现价</p>
+                            <p class="text-[11px] text-slate-400">宣派前为非保证；归原后可逐步形成新的保证利益，但现价仍按规则折现。</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-2">
+                        <span class="w-3 h-3 rounded bg-orange-500 shrink-0 mt-0.5"></span>
+                        <div>
+                            <p class="font-semibold text-slate-200">终期红利现价</p>
+                            <p class="text-[11px] text-slate-400">非保证，长期展示中占比最高、波动也最大；第40年占预期总值约80.3%。</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-2">
+                        <span class="w-3 h-3 rounded bg-purple-500 shrink-0 mt-0.5"></span>
+                        <div>
+                            <p class="font-semibold text-slate-200">顶部金线与紫色虚线</p>
+                            <p class="text-[11px] text-slate-400">金线为三层面积合计后的预期退保总价值；紫色虚线为3%复利机会成本对照。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 右侧：滑块细节观测面板 -->
+            <div class="glass-card rounded-3xl p-6 flex flex-col justify-between border-amber-500/10">
+                <div class="space-y-6">
+                    <div>
+                        <h2 class="text-xl font-bold text-white flex items-center gap-2">
+                            <span class="w-1 h-6 bg-teal-500 rounded-full"></span>
+                            单年数据穿透观测器
+                        </h2>
+                        <p class="text-xs text-slate-400 mt-1">滑动或直接输入年度，看清对应年份的各部分资产构成</p>
+                    </div>
+
+                    <!-- 年度滑块控制 -->
+                    <div class="space-y-4 bg-slate-900/50 p-4 rounded-2xl border border-slate-800">
+                        <div class="flex justify-between items-center">
+                            <label class="text-sm text-slate-300 font-medium">目标保单年度</label>
+                            <div class="flex items-center gap-2">
+                                <input type="number" id="input-year" min="1" max="90" value="40" oninput="onYearInputChange(this.value)" class="w-16 bg-slate-950 border border-slate-800 rounded-lg px-2 py-1 text-center font-bold text-amber-400 text-sm focus:outline-none focus:border-amber-500">
+                                <span class="text-xs text-slate-400">年</span>
+                            </div>
+                        </div>
+                        <input type="range" id="slider-year" min="1" max="90" value="40" oninput="onYearSliderChange(this.value)" class="w-full h-2 bg-slate-950 rounded-lg appearance-none cursor-pointer accent-amber-500">
+                        <div class="flex justify-between text-[11px] text-slate-500">
+                            <span>第 1 年 (首年)</span>
+                            <span>第 40 年 (养老期)</span>
+                            <span>第 90 年 (终局)</span>
+                        </div>
+                    </div>
+
+                    <!-- 资产堆叠条 -->
+                    <div class="space-y-4">
+                        <h3 class="text-xs font-semibold text-slate-400 uppercase tracking-wider">保单价值构成占比</h3>
+                        
+                        <!-- 动态堆叠条 -->
+                        <div class="w-full h-6 rounded-full overflow-hidden flex bg-slate-950 border border-slate-850">
+                            <div id="bar-guaranteed" class="bg-teal-500 h-full transition-all duration-300" style="width: 10.8%"></div>
+                            <div id="bar-reversionary" class="bg-yellow-500 h-full transition-all duration-300" style="width: 8.9%"></div>
+                            <div id="bar-terminal" class="bg-amber-600 h-full transition-all duration-300" style="width: 80.3%"></div>
+                        </div>
+
+                        <!-- 细分指标 -->
+                        <div class="space-y-2.5 text-xs">
+                            <!-- Guaranteed -->
+                            <div class="flex justify-between items-center bg-slate-900/30 p-2.5 rounded-xl border border-slate-800/40">
+                                <div class="flex items-center gap-2">
+                                    <span class="w-2 h-2 rounded bg-teal-500"></span>
+                                    <span class="text-slate-300">保证现金价值</span>
+                                </div>
+                                <div class="text-right">
+                                    <span id="txt-guaranteed" class="font-bold text-white">$391,800</span>
+                                    <span id="pct-guaranteed" class="text-[10px] text-teal-400 ml-1">(10.8%)</span>
+                                </div>
+                            </div>
+                            <!-- Reversionary -->
+                            <div class="flex justify-between items-center bg-slate-900/30 p-2.5 rounded-xl border border-slate-800/40">
+                                <div class="flex items-center gap-2">
+                                    <span class="w-2 h-2 rounded bg-yellow-500"></span>
+                                    <span class="text-slate-300">归原红利现价 (非保证)</span>
+                                </div>
+                                <div class="text-right">
+                                    <span id="txt-reversionary" class="font-bold text-white">$320,956</span>
+                                    <span id="pct-reversionary" class="text-[10px] text-yellow-400 ml-1">(8.9%)</span>
+                                </div>
+                            </div>
+                            <!-- Terminal -->
+                            <div class="flex justify-between items-center bg-slate-900/30 p-2.5 rounded-xl border border-slate-800/40">
+                                <div class="flex items-center gap-2">
+                                    <span class="w-2 h-2 rounded bg-amber-600"></span>
+                                    <span class="text-slate-300">终期红利现价 (非保证)</span>
+                                </div>
+                                <div class="text-right">
+                                    <span id="txt-terminal" class="font-bold text-white">$2,898,408</span>
+                                    <span id="pct-terminal" class="text-[10px] text-amber-500 ml-1">(80.3%)</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 底部对比栏 -->
+                <div class="mt-6 border-t border-slate-800/80 pt-4 space-y-3 bg-gradient-to-r from-purple-950/20 to-slate-900/10 p-3 rounded-2xl">
+                    <p class="text-xs font-semibold text-purple-300 flex items-center gap-1.5">
+                        <svg class="w-4 h-4 text-purple-400" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" /></svg>
+                        对比 3% 年化复利表现
+                    </p>
+                    <div class="grid grid-cols-2 gap-3 text-xs">
+                        <div class="bg-slate-950 p-2.5 rounded-xl border border-slate-800">
+                            <p class="text-[10px] text-slate-500">预期总值 vs 本金倍数</p>
+                            <p id="compare-premium" class="text-lg font-bold text-amber-400 mt-0.5">12.04 倍</p>
+                        </div>
+                        <div class="bg-slate-950 p-2.5 rounded-xl border border-slate-800">
+                            <p class="text-[10px] text-slate-500">预期总值 vs 3% 复利</p>
+                            <p id="compare-compound" class="text-lg font-bold text-purple-400 mt-0.5">3.74 倍</p>
+                        </div>
+                    </div>
+                    <div class="bg-slate-950/40 p-2.5 rounded-xl border border-slate-800 text-[10px] text-slate-400">
+                        * 同期 3% 复利资产累计总本息预计为: <span id="txt-compound-val" class="font-bold text-purple-300">$964,361</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- 一次性实缴口径对比图 -->
+        <section class="glass-card rounded-3xl p-6 border-purple-500/10">
+            <div class="flex flex-col lg:flex-row lg:items-start lg:justify-between gap-5 mb-5">
+                <div class="max-w-4xl">
+                    <h2 class="text-xl font-bold text-white flex items-center gap-2">
+                        <span class="w-1 h-6 bg-purple-500 rounded-full"></span>
+                        一次性实缴 $261,021 口径：保单价值构成 vs 3%复利
+                    </h2>
+                    <p class="text-xs text-slate-400 mt-1 leading-relaxed">
+                        这里把 5年缴总保费 $300,000 扣除基本回赠 $13,800 与保证预缴利息 $25,179 后的实际应缴额 <strong class="text-purple-300">$261,021</strong> 作为一次性现金支出观察。保单价值改用堆叠面积展示：保证现金价值、归原红利现价、终期红利现价三层面积的总高度，即为预期退保总价值；紫色虚线表示同一笔 $261,021 按 3% 年化复利滚存的对照资产值。
+                    </p>
+                    <p class="text-[11px] text-slate-500 mt-1 leading-relaxed">
+                        说明：原页面为美元保单口径，故本节使用美元符号 $。如果实际资金是人民币，需要另按汇率换算后再比较。该图只改变“投资成本/现金流比较口径”，不等于保险公司承诺用 $261,021 生成相同利益表。
+                    </p>
+                </div>
+                <div class="flex flex-wrap gap-2 items-center lg:justify-end">
+                    <div class="flex bg-slate-900 rounded-lg p-1 border border-slate-800 text-xs">
+                        <button id="btn-lump-scale-linear" onclick="setLumpChartScale('linear')" class="px-2.5 py-1.5 rounded-md bg-purple-500 text-white font-medium transition-all">线性刻度</button>
+                        <button id="btn-lump-scale-log" onclick="setLumpChartScale('logarithmic')" class="px-2.5 py-1.5 rounded-md text-slate-400 hover:text-white transition-colors">对数刻度</button>
+                    </div>
+                    <div class="flex bg-slate-900 rounded-lg p-1 border border-slate-800 text-xs">
+                        <button id="btn-lump-zoom-10" onclick="setLumpZoomRange(10)" class="px-2.5 py-1.5 rounded-md text-slate-400 hover:text-white transition-colors">10年</button>
+                        <button id="btn-lump-zoom-20" onclick="setLumpZoomRange(20)" class="px-2.5 py-1.5 rounded-md text-slate-400 hover:text-white transition-colors">20年</button>
+                        <button id="btn-lump-zoom-30" onclick="setLumpZoomRange(30)" class="px-2.5 py-1.5 rounded-md text-slate-400 hover:text-white transition-colors">30年</button>
+                        <button id="btn-lump-zoom-60" onclick="setLumpZoomRange(60)" class="px-2.5 py-1.5 rounded-md text-slate-400 hover:text-white transition-colors">60年</button>
+                        <button id="btn-lump-zoom-90" onclick="setLumpZoomRange(90)" class="px-2.5 py-1.5 rounded-md bg-slate-800 text-slate-200 font-medium transition-all">完整90年</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 xl:grid-cols-4 gap-5">
+                <div class="xl:col-span-3 bg-slate-950/30 rounded-2xl p-4 border border-slate-800">
+                    <div class="relative w-full h-[420px]">
+                        <canvas id="lumpSumChart"></canvas>
+                    </div>
+                </div>
+                <div class="space-y-3 text-xs">
+                    <div class="rounded-2xl p-4 bg-slate-950/50 border border-purple-500/20">
+                        <p class="text-slate-400">一次性实缴金额</p>
+                        <p class="text-2xl font-bold text-purple-300 mt-1">$261,021</p>
+                        <p class="text-[11px] text-slate-500 mt-1">= $300,000 − $13,800 − $25,179</p>
+                    </div>
+                    <div class="rounded-2xl p-4 bg-slate-950/50 border border-slate-800">
+                        <p class="font-semibold text-slate-200 mb-2">图中面积与线条含义</p>
+                        <div class="space-y-2 text-slate-400">
+                            <p><span class="inline-block w-2.5 h-2.5 rounded bg-amber-500 mr-1"></span>预期退保总价值：保证现金价值 + 非保证归原红利现价 + 非保证终期红利现价。</p>
+                            <p><span class="inline-block w-2.5 h-2.5 rounded bg-teal-500 mr-1"></span>保证现金价值：合同保证部分，但不是银行存款本金。</p>
+                            <p><span class="inline-block w-2.5 h-2.5 rounded bg-yellow-500 mr-1"></span>归原红利现价：红利宣派前为非保证；一经宣派并归原后，可逐步形成新的保证利益，但其现价仍需按保单规则折现计算。</p>
+                            <p><span class="inline-block w-2.5 h-2.5 rounded bg-orange-500 mr-1"></span>终期红利现价：非保证，长期展示中占比最高、波动也最大。</p>
+                            <p><span class="inline-block w-2.5 h-2.5 rounded bg-purple-500 mr-1"></span>3%复利：$261,021 单笔资金滚存的机会成本对照线。</p>
+                        </div>
+                    </div>
+                    <div class="rounded-2xl p-4 bg-red-950/10 border border-red-500/20 text-slate-400 leading-relaxed">
+                        <p class="font-semibold text-red-300 mb-1">阅读重点</p>
+                        <p>若用实际实缴 $261,021 作为本金口径，预期回本会显得更早，但这主要来自优惠降低了初始现金流；保单长期优势仍依赖非保证红利，尤其是终期红利。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 收益对照表 -->
+        <section class="glass-card rounded-3xl p-6">
+            <div class="mb-6">
+                <h2 class="text-xl font-bold text-white flex items-center gap-2">
+                    <span class="w-1 h-6 bg-red-500 rounded-full"></span>
+                    核心年份「利益演示核对表」
+                </h2>
+                <p class="text-xs text-slate-400 mt-1">以图片中的利益演示为准，展示不同周期的保证利益与非保证收益差异</p>
+            </div>
+
+            <!-- 表格容器 -->
+            <div class="overflow-x-auto rounded-xl border border-slate-800 bg-slate-950/40">
+                <table class="min-w-full divide-y divide-slate-850 text-left text-sm text-slate-300">
+                    <thead class="bg-slate-900 text-slate-400 text-xs uppercase tracking-wider font-semibold">
+                        <tr>
+                            <th scope="col" class="px-4 py-3.5">保单年度 (对应年龄)</th>
+                            <th scope="col" class="px-4 py-3.5">已缴总保费</th>
+                            <th scope="col" class="px-4 py-3.5 text-teal-400 bg-teal-500/5">保证退保价值 (保证IRR)</th>
+                            <th scope="col" class="px-4 py-3.5 text-purple-400 bg-purple-500/5">3% 复利对标资产值</th>
+                            <th scope="col" class="px-4 py-3.5 text-amber-400 bg-amber-500/5">预期退保总值 (预期IRR)</th>
+                            <th scope="col" class="px-4 py-3.5">终期红利占比</th>
+                            <th scope="col" class="px-4 py-3.5">核心结论与决策建议</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-850 text-xs">
+                        <!-- Y2 -->
+                        <tr class="hover:bg-slate-900/40 transition-colors">
+                            <td class="px-4 py-4 font-bold text-slate-200">第 2 年 <span class="text-[10px] text-slate-500">(缴费结束)</span></td>
+                            <td class="px-4 py-4">$300,000</td>
+                            <td class="px-4 py-4 text-teal-400 bg-teal-500/5 font-medium">$60,000 <span class="text-[10px] text-slate-500">(较总保费亏损80.0%)</span></td>
+                            <td class="px-4 py-4 text-purple-400 bg-purple-500/5 font-medium">$313,635</td>
+                            <td class="px-4 py-4 text-amber-400 bg-amber-500/5 font-medium">$114,639 <span class="text-[10px] text-slate-500">(前期退保折损大)</span></td>
+                            <td class="px-4 py-4">35.7%</td>
+                            <td class="px-4 py-4 text-slate-400">
+                                <span class="text-red-400 font-semibold">高折损期：</span>极早期退保损失重大。请确保前 5-10 年资金完全无需动用。
+                            </td>
+                        </tr>
+                        <!-- Y6 -->
+                        <tr class="hover:bg-slate-900/40 transition-colors bg-amber-950/10">
+                            <td class="px-4 py-4 font-bold text-slate-200">第 6 年 <span class="text-[10px] text-amber-500">(预期回本)</span></td>
+                            <td class="px-4 py-4">$300,000</td>
+                            <td class="px-4 py-4 text-teal-400 bg-teal-500/5 font-medium">$126,900 <span class="text-[10px] text-slate-500">(保证仍大幅低于本金)</span></td>
+                            <td class="px-4 py-4 text-purple-400 bg-purple-500/5 font-medium">$352,982</td>
+                            <td class="px-4 py-4 text-amber-400 bg-amber-500/5 font-bold">$309,170 <span class="text-[10px] text-emerald-400">(预期IRR: 0.55%)</span></td>
+                            <td class="px-4 py-4">45.5%</td>
+                            <td class="px-4 py-4 text-slate-400">
+                                <span class="text-amber-400 font-semibold">预期平衡期：</span>总现金价值首度超越本金，但此时<span class="text-teal-400 font-semibold">保证现金价值仍低于总保费约 57.7%</span>。
+                            </td>
+                        </tr>
+                        <!-- Y20 -->
+                        <tr class="hover:bg-slate-900/40 transition-colors">
+                            <td class="px-4 py-4 font-bold text-slate-200">第 20 年 <span class="text-[10px] text-slate-500">(黄金奋斗期)</span></td>
+                            <td class="px-4 py-4">$300,000</td>
+                            <td class="px-4 py-4 text-teal-400 bg-teal-500/5 font-medium">$335,100 <span class="text-[10px] text-slate-400">(保证已回本)</span></td>
+                            <td class="px-4 py-4 text-purple-400 bg-purple-500/5 font-medium">$542,398</td>
+                            <td class="px-4 py-4 text-amber-400 bg-amber-500/5 font-medium">$934,832 <span class="text-[10px] text-slate-400">(预期IRR: 6.00%)</span></td>
+                            <td class="px-4 py-4">48.4%</td>
+                            <td class="px-4 py-4 text-slate-400">
+                                <span class="text-emerald-400 font-semibold">分红爆发期：</span>保证现金价值已在第13年超过总保费；第20年预期总值约为3%复利基准的1.72倍。
+                            </td>
+                        </tr>
+                        <!-- Y32 -->
+                        <tr class="hover:bg-slate-900/40 transition-colors bg-teal-950/10">
+                            <td class="px-4 py-4 font-bold text-slate-200">第 32 年 <span class="text-[10px] text-teal-400">(长期持有)</span></td>
+                            <td class="px-4 py-4">$300,000</td>
+                            <td class="px-4 py-4 text-teal-400 bg-teal-500/5 font-bold">$361,500 <span class="text-[10px] text-teal-400">(保证IRR: 0.59%)</span></td>
+                            <td class="px-4 py-4 text-purple-400 bg-purple-500/5 font-medium">$768,015</td>
+                            <td class="px-4 py-4 text-amber-400 bg-amber-500/5 font-medium">$2,099,039 <span class="text-[10px] text-slate-400">(预期IRR: 6.37%)</span></td>
+                            <td class="px-4 py-4">71.0%</td>
+                            <td class="px-4 py-4 text-slate-400">
+                                <span class="text-teal-400 font-semibold">长期累积期：</span>非保证部分占比突破 70%。保证现金价值虽高于本金，但保证IRR仅约0.59%，仍需重视通胀、汇率及保险公司信用风险。
+                            </td>
+                        </tr>
+                        <!-- Y40 -->
+                        <tr class="hover:bg-slate-900/40 transition-colors bg-slate-900/50">
+                            <td class="px-4 py-4 font-bold text-slate-200">第 40 年 <span class="text-[10px] text-slate-500">(品质养老期)</span></td>
+                            <td class="px-4 py-4">$300,000</td>
+                            <td class="px-4 py-4 text-teal-400 bg-teal-500/5 font-medium">$391,800 <span class="text-[10px] text-slate-500">(保证IRR: 0.68%)</span></td>
+                            <td class="px-4 py-4 text-purple-400 bg-purple-500/5 font-medium">$964,361</td>
+                            <td class="px-4 py-4 text-amber-400 bg-amber-500/5 font-bold">$3,611,154 <span class="text-[10px] text-amber-400">(预期IRR: 6.50%)</span></td>
+                            <td class="px-4 py-4">80.3%</td>
+                            <td class="px-4 py-4 text-slate-400">
+                                <span class="text-amber-400 font-semibold">长期展示期：</span>预期退保总价值约361万美元，约12.04倍本金；其中超过80%来自非保证终期红利。
+                            </td>
+                        </tr>
+                        <!-- Y90 -->
+                        <tr class="hover:bg-slate-900/40 transition-colors">
+                            <td class="px-4 py-4 font-bold text-slate-200">第 90 年 <span class="text-[10px] text-slate-500">(财富终局)</span></td>
+                            <td class="px-4 py-4">$300,000</td>
+                            <td class="px-4 py-4 text-teal-400 bg-teal-500/5 font-medium">$731,100 <span class="text-[10px] text-slate-500">(保证IRR: 1.00%)</span></td>
+                            <td class="px-4 py-4 text-purple-400 bg-purple-500/5 font-medium">$4,166,197</td>
+                            <td class="px-4 py-4 text-amber-400 bg-amber-500/5 font-bold">$84,164,006 <span class="text-[10px] text-amber-400">(预期IRR: 6.50%)</span></td>
+                            <td class="px-4 py-4">98.0%</td>
+                            <td class="px-4 py-4 text-slate-400">
+                                <span class="text-indigo-400 font-semibold">极长期展示期：</span>终期红利占比接近98%，长期结果高度依赖非保证红利实现；适合把它作为长期传承工具观察，而不是短中期确定收益工具。
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+
+
+        <!-- 持有周期与美元真实购买力决策区 -->
+        <section class="glass-card rounded-3xl p-6 border-cyan-500/10">
+            <div class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-4 mb-6">
+                <div>
+                    <h2 class="text-xl font-bold text-white flex items-center gap-2">
+                        <span class="w-1 h-6 bg-cyan-500 rounded-full"></span>
+                        投资价值判断：到底要储蓄多久才值得？
+                    </h2>
+                    <p class="text-xs text-slate-400 mt-1 leading-relaxed">
+                        这类香港美元分红储蓄险的核心不是短期收益，而是长期美元资产、复利、分红与传承安排。判断是否值得，不能只看第40年或第90年的演示金额，还要同时看三件事：持有周期、非保证红利占比、美元真实购买力。
+                    </p>
+                </div>
+                <div class="text-xs rounded-full px-3 py-1.5 border border-cyan-500/20 bg-cyan-500/10 text-cyan-300">
+                    核心结论：20年只是起点，30–40年才是主要价值区间
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-4 mb-6">
+                <div class="rounded-2xl p-4 bg-red-950/10 border border-red-500/20">
+                    <p class="text-xs text-red-300 font-semibold mb-1">0–10年</p>
+                    <p class="text-lg font-bold text-white">不适合作为投资</p>
+                    <p class="text-xs text-slate-400 mt-2 leading-relaxed">前期退保折损高，第2年预期退保总值仅约 $114,639，保证退保价值仅 $60,000。即使第6年预期回本，也高度依赖非保证红利。</p>
+                </div>
+                <div class="rounded-2xl p-4 bg-amber-950/10 border border-amber-500/20">
+                    <p class="text-xs text-amber-300 font-semibold mb-1">13–20年</p>
+                    <p class="text-lg font-bold text-white">开始具备储蓄意义</p>
+                    <p class="text-xs text-slate-400 mt-2 leading-relaxed">第13年左右保证现金价值才超过总保费；第20年预期退保总值约 $934,832，才开始体现较明显的长期储蓄价值。</p>
+                </div>
+                <div class="rounded-2xl p-4 bg-emerald-950/10 border border-emerald-500/20">
+                    <p class="text-xs text-emerald-300 font-semibold mb-1">30年以上</p>
+                    <p class="text-lg font-bold text-white">进入合理配置区间</p>
+                    <p class="text-xs text-slate-400 mt-2 leading-relaxed">第30年以后，复利曲线与3%基准开始明显拉开，但非保证部分占比也快速抬升，更适合长期美元资产配置、养老、教育或传承。</p>
+                </div>
+                <div class="rounded-2xl p-4 bg-purple-950/10 border border-purple-500/20">
+                    <p class="text-xs text-purple-300 font-semibold mb-1">35–40年以上</p>
+                    <p class="text-lg font-bold text-white">产品优势最明显</p>
+                    <p class="text-xs text-slate-400 mt-2 leading-relaxed">第40年预期退保总值约 $3.61M，但保证现金价值仅约 $391,800。优势来自非保证红利，尤其是终期红利。</p>
+                </div>
+            </div>
+
+            <div class="overflow-x-auto rounded-xl border border-slate-800 bg-slate-950/40 mb-6">
+                <table class="min-w-full divide-y divide-slate-800 text-left text-xs text-slate-300">
+                    <thead class="bg-slate-900 text-slate-400">
+                        <tr>
+                            <th class="px-4 py-3">持有周期</th>
+                            <th class="px-4 py-3">是否值得</th>
+                            <th class="px-4 py-3">主要依据</th>
+                            <th class="px-4 py-3">决策建议</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-800">
+                        <tr>
+                            <td class="px-4 py-3 font-semibold text-slate-200">0–5年</td>
+                            <td class="px-4 py-3 text-red-300 font-semibold">不值得</td>
+                            <td class="px-4 py-3 text-slate-400">处于高折损期，退保价值明显低于已缴保费。</td>
+                            <td class="px-4 py-3 text-slate-400">若未来5年可能用钱，不建议配置。</td>
+                        </tr>
+                        <tr>
+                            <td class="px-4 py-3 font-semibold text-slate-200">6–10年</td>
+                            <td class="px-4 py-3 text-orange-300 font-semibold">仍不理想</td>
+                            <td class="px-4 py-3 text-slate-400">第6年只是预期退保总值超过本金，保证现金价值仍远低于本金。</td>
+                            <td class="px-4 py-3 text-slate-400">不能把“预期回本”理解为确定回本。</td>
+                        </tr>
+                        <tr>
+                            <td class="px-4 py-3 font-semibold text-slate-200">13年左右</td>
+                            <td class="px-4 py-3 text-amber-300 font-semibold">安全边际改善</td>
+                            <td class="px-4 py-3 text-slate-400">保证现金价值开始超过总保费，但保证IRR仍很低。</td>
+                            <td class="px-4 py-3 text-slate-400">只说明最差保证结果较前期改善，不代表投资回报优秀。</td>
+                        </tr>
+                        <tr>
+                            <td class="px-4 py-3 font-semibold text-slate-200">20年左右</td>
+                            <td class="px-4 py-3 text-emerald-300 font-semibold">开始有价值</td>
+                            <td class="px-4 py-3 text-slate-400">第20年预期退保总值约 $934,832，约为3%复利基准的1.72倍。</td>
+                            <td class="px-4 py-3 text-slate-400">适合把20年作为最低认真考虑期限。</td>
+                        </tr>
+                        <tr>
+                            <td class="px-4 py-3 font-semibold text-slate-200">30–40年以上</td>
+                            <td class="px-4 py-3 text-cyan-300 font-semibold">较符合产品定位</td>
+                            <td class="px-4 py-3 text-slate-400">长期预期总值明显放大，但非保证终期红利占比越来越高。</td>
+                            <td class="px-4 py-3 text-slate-400">适合长期美元资产、养老、教育或财富传承，不适合短中期理财。</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-4 text-xs">
+                <div class="rounded-2xl p-4 bg-slate-950/50 border border-slate-800">
+                    <p class="font-semibold text-slate-200 mb-2">最低判断线</p>
+                    <p class="text-slate-400 leading-relaxed">如果不能接受至少 <strong class="text-amber-300">20年不动用</strong> 这笔资金，不建议购买。20年之前，这份保单的投资属性并不强，更多是在等待现金价值恢复和分红累积。</p>
+                </div>
+                <div class="rounded-2xl p-4 bg-slate-950/50 border border-slate-800">
+                    <p class="font-semibold text-slate-200 mb-2">合理使用线</p>
+                    <p class="text-slate-400 leading-relaxed">如果可以持有 <strong class="text-emerald-300">30年以上</strong>，并且确实有美元资产、海外教育、养老或传承需求，才比较符合这类产品的真实定位。</p>
+                </div>
+                <div class="rounded-2xl p-4 bg-slate-950/50 border border-slate-800">
+                    <p class="font-semibold text-slate-200 mb-2">核心风险线</p>
+                    <p class="text-slate-400 leading-relaxed">第40年以后展示出的高收益，大部分来自 <strong class="text-orange-300">非保证终期红利</strong>。它不是确定收益，也不是银行存款或刚性兑付。</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 美元通胀与人民币真实购买力分析 -->
+        <section class="glass-card rounded-3xl p-6 border-indigo-500/10">
+            <div class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-4 mb-6">
+                <div>
+                    <h2 class="text-xl font-bold text-white flex items-center gap-2">
+                        <span class="w-1 h-6 bg-indigo-500 rounded-full"></span>
+                        美元贬值、通胀与真实购买力：6.5%不能直接当真实收益
+                    </h2>
+                    <p class="text-xs text-slate-400 mt-1 leading-relaxed">
+                        页面中的预期IRR属于美元名义收益率。真正判断是否划算，需要进一步扣除美元通胀，并考虑未来是否要换回人民币使用。未来消费货币不同，结论会明显不同。
+                    </p>
+                </div>
+                <div class="text-xs rounded-full px-3 py-1.5 border border-indigo-500/20 bg-indigo-500/10 text-indigo-300">
+                    名义收益 ≠ 实际购买力收益
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-5 mb-6">
+                <div class="rounded-2xl p-5 bg-slate-950/50 border border-slate-800">
+                    <h3 class="font-bold text-slate-100 mb-3">美元名义收益与真实收益的关系</h3>
+                    <div class="space-y-3 text-xs text-slate-400 leading-relaxed">
+                        <p>如果长期预期IRR为 <strong class="text-amber-300">6.5%</strong>，但美元长期通胀为 <strong class="text-purple-300">3%</strong>，那么真实购买力收益大约为：</p>
+                        <div class="rounded-xl bg-slate-900/70 border border-slate-800 p-3 text-center">
+                            <p class="text-slate-300 font-mono text-sm">(1 + 6.5%) ÷ (1 + 3%) − 1 ≈ <span class="text-emerald-300 font-bold">3.4%</span></p>
+                        </div>
+                        <p>这说明销售材料中看到的长期6.5%并不是“实际变富6.5%”。扣除美元通胀后，它更接近一个长期中等收益的美元资产组合。</p>
+                    </div>
+                </div>
+
+                <div class="rounded-2xl p-5 bg-slate-950/50 border border-slate-800">
+                    <h3 class="font-bold text-slate-100 mb-3">如果未来主要换成人民币使用</h3>
+                    <div class="space-y-3 text-xs text-slate-400 leading-relaxed">
+                        <p>如果未来主要在中国生活、消费货币是人民币，还要额外考虑美元兑人民币的长期变化。若美元相对人民币长期每年贬值2%，则人民币口径真实收益可能变成：</p>
+                        <div class="rounded-xl bg-slate-900/70 border border-slate-800 p-3 text-center">
+                            <p class="text-slate-300 font-mono text-sm">(1 + 6.5%) ÷ (1 + 3%) ÷ (1 + 2%) − 1 ≈ <span class="text-amber-300 font-bold">1.4%</span></p>
+                        </div>
+                        <p>这种情况下，美元名义收益看起来仍高，但换算成未来人民币真实购买力后，优势会被明显削弱。</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="overflow-x-auto rounded-xl border border-slate-800 bg-slate-950/40 mb-6">
+                <table class="min-w-full divide-y divide-slate-800 text-left text-xs text-slate-300">
+                    <thead class="bg-slate-900 text-slate-400">
+                        <tr>
+                            <th class="px-4 py-3">情景假设</th>
+                            <th class="px-4 py-3">名义预期IRR</th>
+                            <th class="px-4 py-3">美元通胀假设</th>
+                            <th class="px-4 py-3">美元兑人民币长期变化</th>
+                            <th class="px-4 py-3">估算真实收益</th>
+                            <th class="px-4 py-3">含义</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-800">
+                        <tr>
+                            <td class="px-4 py-3 font-semibold text-slate-200">只看美元名义口径</td>
+                            <td class="px-4 py-3 text-amber-300 font-semibold">6.5%</td>
+                            <td class="px-4 py-3">不扣除</td>
+                            <td class="px-4 py-3">不考虑</td>
+                            <td class="px-4 py-3 text-amber-300 font-semibold">6.5%</td>
+                            <td class="px-4 py-3 text-slate-400">销售演示最常见口径，但不是实际购买力。</td>
+                        </tr>
+                        <tr>
+                            <td class="px-4 py-3 font-semibold text-slate-200">美元真实购买力口径</td>
+                            <td class="px-4 py-3">6.5%</td>
+                            <td class="px-4 py-3">3.0%</td>
+                            <td class="px-4 py-3">不考虑</td>
+                            <td class="px-4 py-3 text-emerald-300 font-semibold">约3.4%</td>
+                            <td class="px-4 py-3 text-slate-400">适合未来主要使用美元的人。</td>
+                        </tr>
+                        <tr>
+                            <td class="px-4 py-3 font-semibold text-slate-200">人民币真实购买力：美元年贬1%</td>
+                            <td class="px-4 py-3">6.5%</td>
+                            <td class="px-4 py-3">3.0%</td>
+                            <td class="px-4 py-3">美元每年贬值1%</td>
+                            <td class="px-4 py-3 text-cyan-300 font-semibold">约2.4%</td>
+                            <td class="px-4 py-3 text-slate-400">仍有一定价值，但不再是高收益。</td>
+                        </tr>
+                        <tr>
+                            <td class="px-4 py-3 font-semibold text-slate-200">人民币真实购买力：美元年贬2%</td>
+                            <td class="px-4 py-3">6.5%</td>
+                            <td class="px-4 py-3">3.0%</td>
+                            <td class="px-4 py-3">美元每年贬值2%</td>
+                            <td class="px-4 py-3 text-orange-300 font-semibold">约1.4%</td>
+                            <td class="px-4 py-3 text-slate-400">收益优势被明显压缩。</td>
+                        </tr>
+                        <tr>
+                            <td class="px-4 py-3 font-semibold text-slate-200">人民币真实购买力：美元年贬3%</td>
+                            <td class="px-4 py-3">6.5%</td>
+                            <td class="px-4 py-3">3.0%</td>
+                            <td class="px-4 py-3">美元每年贬值3%</td>
+                            <td class="px-4 py-3 text-red-300 font-semibold">约0.3%</td>
+                            <td class="px-4 py-3 text-slate-400">真实收益几乎被通胀与汇率吞噬。</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs">
+                <div class="rounded-2xl p-4 bg-slate-950/50 border border-blue-500/20">
+                    <p class="font-semibold text-blue-300 mb-2">未来用美元</p>
+                    <p class="text-slate-400 leading-relaxed">如果未来有海外教育、海外养老、移民、全球消费或美元资产配置需求，美元贬值问题相对可控，因为资产和支出货币基本匹配。</p>
+                </div>
+                <div class="rounded-2xl p-4 bg-slate-950/50 border border-orange-500/20">
+                    <p class="font-semibold text-orange-300 mb-2">未来用人民币</p>
+                    <p class="text-slate-400 leading-relaxed">如果未来主要在国内生活，最终要把美元换成人民币使用，则必须把汇率周期纳入决策，不能只看美元名义IRR。</p>
+                </div>
+                <div class="rounded-2xl p-4 bg-slate-950/50 border border-red-500/20">
+                    <p class="font-semibold text-red-300 mb-2">不要重仓</p>
+                    <p class="text-slate-400 leading-relaxed">这份产品可以作为家庭长期美元资产的一部分，但不宜作为主要投资仓位，更不能替代高流动性的现金、债券、基金或应急资金。</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 最终配置建议 -->
+        <section class="glass-card rounded-3xl p-6 border-emerald-500/10">
+            <div class="mb-5">
+                <h2 class="text-xl font-bold text-white flex items-center gap-2">
+                    <span class="w-1 h-6 bg-emerald-500 rounded-full"></span>
+                    最终配置建议：什么人适合，什么人不适合？
+                </h2>
+                <p class="text-xs text-slate-400 mt-1 leading-relaxed">以下不是投保建议，而是从资金期限、收益确定性、美元需求和风险承受能力角度做出的决策框架。</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
+                <div class="rounded-2xl p-5 bg-emerald-950/10 border border-emerald-500/20">
+                    <h3 class="text-lg font-bold text-emerald-300 mb-3">比较适合的人</h3>
+                    <div class="space-y-3 text-xs text-slate-300 leading-relaxed">
+                        <p><strong class="text-white">1. 明确能长期持有：</strong>至少20年不动用，最好能接受30–40年以上的储蓄周期。</p>
+                        <p><strong class="text-white">2. 有真实美元需求：</strong>未来可能用于海外教育、海外养老、移民、全球资产配置或跨境传承。</p>
+                        <p><strong class="text-white">3. 接受非保证红利：</strong>理解长期高收益主要来自归原红利和终期红利，尤其是终期红利，不把演示IRR当承诺收益。</p>
+                        <p><strong class="text-white">4. 资金只是家庭资产一部分：</strong>购买后仍有足够人民币现金流、应急资金和流动资产，不影响生活与其他投资机会。</p>
+                    </div>
+                </div>
+
+                <div class="rounded-2xl p-5 bg-red-950/10 border border-red-500/20">
+                    <h3 class="text-lg font-bold text-red-300 mb-3">不太适合的人</h3>
+                    <div class="space-y-3 text-xs text-slate-300 leading-relaxed">
+                        <p><strong class="text-white">1. 未来10年可能用钱：</strong>包括买房、创业、家庭大额支出、子女短期教育支出等。</p>
+                        <p><strong class="text-white">2. 追求确定收益：</strong>如果主要目标是稳健、确定、可随时取用，这份产品并不合适。</p>
+                        <p><strong class="text-white">3. 只看6.5%演示收益：</strong>如果不能接受红利下调、终期红利波动和长期美元购买力变化，不应购买。</p>
+                        <p><strong class="text-white">4. 没有美元支出场景：</strong>未来主要在国内消费、收入和支出都以人民币为主时，需要更谨慎比较人民币资产机会成本。</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-5 rounded-2xl p-5 bg-slate-950/60 border border-amber-500/20">
+                <p class="text-sm font-bold text-amber-300 mb-2">一句话结论</p>
+                <p class="text-sm text-slate-300 leading-relaxed">
+                    这份保险不是短中期理财，也不是确定6.5%的美元收益产品。它更适合被看作 <strong class="text-white">长期美元分红储蓄与传承工具</strong>：如果只能放10年以内，不建议；如果能放20年，只是开始有价值；如果能放30–40年以上，并且确实需要美元资产，才值得认真考虑。
+                </p>
+            </div>
+        </section>
+
+
+        <!-- 深度分析与避坑指南 -->
+        <section class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <!-- Disclosing Risks -->
+            <div class="glass-card rounded-3xl p-6 border-red-500/10">
+                <h3 class="text-lg font-bold text-red-400 flex items-center gap-2 mb-3">
+                    <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" /></svg>
+                    非保证红利与主要风险
+                </h3>
+                <div class="space-y-3.5 text-xs text-slate-300 leading-relaxed">
+                    <p>
+                        <strong class="text-amber-400">1. 分红水准会随时下调吗？</strong><br>
+                        会。永明金融会根据其分红基金的实际投资表现（股票市场的繁荣与低迷）、保单的退保率以及公司的营运开支来调整非保证红利。预期红利不是契约约束，在市场极端低迷时存在减红风险。
+                    </p>
+                    <p>
+                        <strong class="text-amber-400">2. 归原红利与终期红利有什么不同？</strong><br>
+                        归原红利（Reversionary Bonus）一经派发即构成保单新的保证面值，但其提取折现仍存在一定打折率。终期红利（Terminal Bonus）则属于一次性分红，只有在保单退保、全额赔付、或理赔时方可最终体现，波动幅度和主观性极高。
+                    </p>
+                    <p>
+                        <strong class="text-purple-400">3. 为什么要和 3% 复利比？</strong><br>
+                        3%复利仅作为一个简化对照基准，不代表无风险收益或产品承诺。通过它可以观察：<strong class="text-white">保单中长期以后，预期总值才明显拉开与3%复利基准的差距，但差额主要来自非保证红利。</strong>
+                    </p>
+                </div>
+            </div>
+
+            <!-- Buying Advice -->
+            <div class="glass-card rounded-3xl p-6 border-emerald-500/10">
+                <h3 class="text-lg font-bold text-emerald-400 flex items-center gap-2 mb-3">
+                    <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+                    投保前核查清单
+                </h3>
+                <div class="space-y-3 text-xs text-slate-300 leading-relaxed">
+                    <div class="flex gap-2.5 items-start">
+                        <span class="p-1 rounded bg-slate-900 text-amber-400 font-bold">1</span>
+                        <p><strong class="text-white">资金锁定期考量：</strong>您是否确保前 10 年绝对不需要动用这 30 万美元？如果中途退保或交费中断，必将面临重大的本金绝对损失。</p>
+                    </div>
+                    <div class="flex gap-2.5 items-start">
+                        <span class="p-1 rounded bg-slate-900 text-amber-400 font-bold">2</span>
+                        <p><strong class="text-white">分红实现率核查：</strong>是否已要求您的顾问提供永明该产品线过往的「红利实现率」（Fulfillment Ratio）？过去几年的大盘动荡是否导致其分红大面积缩水？</p>
+                    </div>
+                    <div class="flex gap-2.5 items-start">
+                        <span class="p-1 rounded bg-slate-900 text-amber-400 font-bold">3</span>
+                        <p><strong class="text-white">多币种实际需求：</strong>您是否具有送子女出国留学、海外养老或者移民等长期跨币种、多币种理财的硬性刚需？如果只在国内使用人民币，需额外承担汇率波动损失风险。</p>
+                    </div>
+                    <div class="flex gap-2.5 items-start">
+                        <span class="p-1 rounded bg-slate-900 text-amber-400 font-bold">4</span>
+                        <p><strong class="text-white">安全阀设定：</strong>不要只看销售宣传图。必须以正式建议书和保单文件为准，对照“保证现金价值表”和“非保证红利假设”，确认最差保证结果是否可接受。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 脚本块：包含全量高精度数据和图表交互逻辑 -->
+    <script>
+        // 1-90年高精度插值复原的完整精算数据库
+        const DB = {
+1:  { premium: 150000, guaranteed: 15000, reversionary: 240, terminal: 3000, total: 18240, irr: "—", death: 157500, gIrr: "—" },
+2:  { premium: 150000, guaranteed: 60000, reversionary: 13734, terminal: 40905, total: 114639, irr: "—", death: 315000, gIrr: "—" },
+3:  { premium: 0, guaranteed: 60000, reversionary: 20685, terminal: 139499, total: 220184, irr: "封闭期", death: 315000, gIrr: "—" },
+4:  { premium: 0, guaranteed: 72000, reversionary: 27690, terminal: 139800, total: 239490, irr: "封闭期", death: 315000, gIrr: "—" },
+5:  { premium: 0, guaranteed: 90000, reversionary: 34752, terminal: 140099, total: 264851, irr: "封闭期", death: 315000, gIrr: "—" },
+6:  { premium: 0, guaranteed: 126900, reversionary: 41870, terminal: 140400, total: 309170, irr: "0.55%", death: 315000, gIrr: "—" },
+7:  { premium: 0, guaranteed: 147000, reversionary: 49044, terminal: 140700, total: 336744, irr: "1.79%", death: 336744, gIrr: "—" },
+8:  { premium: 0, guaranteed: 165000, reversionary: 56277, terminal: 143099, total: 364376, irr: "2.62%", death: 364376, gIrr: "—" },
+9:  { premium: 0, guaranteed: 187500, reversionary: 63567, terminal: 143400, total: 394467, irr: "3.27%", death: 394467, gIrr: "—" },
+10:  { premium: 0, guaranteed: 219600, reversionary: 70916, terminal: 144987, total: 435503, irr: "4.00%", death: 435503, gIrr: "—" },
+11:  { premium: 0, guaranteed: 220200, reversionary: 78323, terminal: 154431, total: 452954, irr: "4.00%", death: 452954, gIrr: "—" },
+12:  { premium: 0, guaranteed: 225600, reversionary: 85790, terminal: 159681, total: 471071, irr: "4.00%", death: 471071, gIrr: "—" },
+13:  { premium: 0, guaranteed: 300600, reversionary: 93317, terminal: 159983, total: 553899, irr: "5.03%", death: 553899, gIrr: "0.02%" },
+14:  { premium: 0, guaranteed: 304500, reversionary: 100902, terminal: 177429, total: 582831, irr: "5.04%", death: 582831, gIrr: "0.11%" },
+15:  { premium: 0, guaranteed: 306000, reversionary: 108549, terminal: 198501, total: 613050, irr: "5.05%", death: 613050, gIrr: "0.14%" },
+16:  { premium: 0, guaranteed: 306900, reversionary: 116258, terminal: 230418, total: 653576, irr: "5.15%", death: 653576, gIrr: "0.15%" },
+17:  { premium: 0, guaranteed: 313200, reversionary: 124028, terminal: 260877, total: 698105, irr: "5.25%", death: 698105, gIrr: "0.26%" },
+18:  { premium: 0, guaranteed: 319500, reversionary: 131861, terminal: 295724, total: 747084, irr: "5.35%", death: 747084, gIrr: "0.36%" },
+19:  { premium: 0, guaranteed: 325500, reversionary: 139755, terminal: 335751, total: 801006, irr: "5.45%", death: 801006, gIrr: "0.44%" },
+20:  { premium: 0, guaranteed: 335100, reversionary: 147714, terminal: 452018, total: 934832, irr: "6.00%", death: 934832, gIrr: "0.57%" },
+21:  { premium: 0, guaranteed: 337200, reversionary: 155735, terminal: 499878, total: 992813, irr: "6.01%", death: 992813, gIrr: "0.57%" },
+22:  { premium: 0, guaranteed: 339600, reversionary: 163821, terminal: 551282, total: 1054703, irr: "6.02%", death: 1054703, gIrr: "0.58%" },
+23:  { premium: 0, guaranteed: 341700, reversionary: 171972, terminal: 606938, total: 1120610, irr: "6.03%", death: 1120610, gIrr: "0.58%" },
+24:  { premium: 0, guaranteed: 343800, reversionary: 180188, terminal: 671111, total: 1195098, irr: "6.06%", death: 1195098, gIrr: "0.58%" },
+25:  { premium: 0, guaranteed: 345900, reversionary: 188469, terminal: 737933, total: 1272302, irr: "6.07%", death: 1272302, gIrr: "0.58%" },
+26:  { premium: 0, guaranteed: 348000, reversionary: 196817, terminal: 815255, total: 1360071, irr: "6.10%", death: 1360071, gIrr: "0.58%" },
+27:  { premium: 0, guaranteed: 350400, reversionary: 205232, terminal: 898274, total: 1453905, irr: "6.13%", death: 1453905, gIrr: "0.59%" },
+28:  { premium: 0, guaranteed: 352500, reversionary: 213713, terminal: 987582, total: 1553795, irr: "6.16%", death: 1553795, gIrr: "0.59%" },
+29:  { premium: 0, guaranteed: 354600, reversionary: 222263, terminal: 1085889, total: 1662752, irr: "6.19%", death: 1662752, gIrr: "0.59%" },
+30:  { premium: 0, guaranteed: 357000, reversionary: 230880, terminal: 1257477, total: 1845357, irr: "6.35%", death: 1845357, gIrr: "0.59%" },
+31:  { premium: 0, guaranteed: 359400, reversionary: 239568, terminal: 1369211, total: 1968179, irr: "6.36%", death: 1968179, gIrr: "0.59%" },
+32:  { premium: 0, guaranteed: 361500, reversionary: 248324, terminal: 1489215, total: 2099039, irr: "6.37%", death: 2099039, gIrr: "0.59%" },
+33:  { premium: 0, guaranteed: 363900, reversionary: 257151, terminal: 1618778, total: 2239829, irr: "6.38%", death: 2239829, gIrr: "0.60%" },
+34:  { premium: 0, guaranteed: 367200, reversionary: 266048, terminal: 1757196, total: 2390444, irr: "6.39%", death: 2390444, gIrr: "0.61%" },
+35:  { premium: 0, guaranteed: 370500, reversionary: 275016, terminal: 1990196, total: 2635712, irr: "6.50%", death: 2635712, gIrr: "0.61%" },
+36:  { premium: 0, guaranteed: 373800, reversionary: 284057, terminal: 2149176, total: 2807033, irr: "6.50%", death: 2807033, gIrr: "0.62%" },
+37:  { premium: 0, guaranteed: 377400, reversionary: 293169, terminal: 2318921, total: 2989490, irr: "6.50%", death: 2989490, gIrr: "0.63%" },
+38:  { premium: 0, guaranteed: 381900, reversionary: 302355, terminal: 2499551, total: 3183806, irr: "6.50%", death: 3183806, gIrr: "0.65%" },
+39:  { premium: 0, guaranteed: 386700, reversionary: 311613, terminal: 2692442, total: 3390755, irr: "6.50%", death: 3390755, gIrr: "0.66%" },
+40:  { premium: 0, guaranteed: 391800, reversionary: 320946, terminal: 2898408, total: 3611154, irr: "6.50%", death: 3611154, gIrr: "0.68%" },
+41:  { premium: 0, guaranteed: 397200, reversionary: 330354, terminal: 3118325, total: 3845879, irr: "6.50%", death: 3845879, gIrr: "0.70%" },
+42:  { premium: 0, guaranteed: 402600, reversionary: 339837, terminal: 3353423, total: 4095860, irr: "6.50%", death: 4095860, gIrr: "0.71%" },
+43:  { premium: 0, guaranteed: 408000, reversionary: 349395, terminal: 3604697, total: 4362092, irr: "6.50%", death: 4362092, gIrr: "0.73%" },
+44:  { premium: 0, guaranteed: 414000, reversionary: 359031, terminal: 3872597, total: 4645628, irr: "6.50%", death: 4645628, gIrr: "0.74%" },
+45:  { premium: 0, guaranteed: 420000, reversionary: 368742, terminal: 4158852, total: 4947594, irr: "6.50%", death: 4947594, gIrr: "0.76%" },
+46:  { premium: 0, guaranteed: 426300, reversionary: 378533, terminal: 4464354, total: 5269187, irr: "6.50%", death: 5269187, gIrr: "0.78%" },
+47:  { premium: 0, guaranteed: 432900, reversionary: 388401, terminal: 4790384, total: 5611685, irr: "6.50%", death: 5611685, gIrr: "0.79%" },
+48:  { premium: 0, guaranteed: 439500, reversionary: 398348, terminal: 5138595, total: 5976443, irr: "6.50%", death: 5976443, gIrr: "0.81%" },
+49:  { premium: 0, guaranteed: 446700, reversionary: 408375, terminal: 5509838, total: 6364913, irr: "6.50%", death: 6364913, gIrr: "0.82%" },
+50:  { premium: 0, guaranteed: 453900, reversionary: 418482, terminal: 5906249, total: 6778631, irr: "6.50%", death: 6778631, gIrr: "0.84%" },
+51:  { premium: 0, guaranteed: 461400, reversionary: 428670, terminal: 6329174, total: 7219244, irr: "6.50%", death: 7219244, gIrr: "0.86%" },
+52:  { premium: 0, guaranteed: 469200, reversionary: 438939, terminal: 6780356, total: 7688495, irr: "6.50%", death: 7688495, gIrr: "0.87%" },
+53:  { premium: 0, guaranteed: 477300, reversionary: 449291, terminal: 7261655, total: 8188245, irr: "6.50%", death: 8188245, gIrr: "0.89%" },
+54:  { premium: 0, guaranteed: 485700, reversionary: 459725, terminal: 7775058, total: 8720483, irr: "6.50%", death: 8720483, gIrr: "0.90%" },
+55:  { premium: 0, guaranteed: 494400, reversionary: 470243, terminal: 8322672, total: 9287315, irr: "6.50%", death: 9287315, gIrr: "0.92%" },
+56:  { premium: 0, guaranteed: 503400, reversionary: 480845, terminal: 8906745, total: 9890990, irr: "6.50%", death: 9890990, gIrr: "0.94%" },
+57:  { premium: 0, guaranteed: 512700, reversionary: 491532, terminal: 9529670, total: 10533902, irr: "6.50%", death: 10533902, gIrr: "0.95%" },
+58:  { premium: 0, guaranteed: 522300, reversionary: 502304, terminal: 10194003, total: 11218607, irr: "6.50%", death: 11218607, gIrr: "0.97%" },
+59:  { premium: 0, guaranteed: 532500, reversionary: 513162, terminal: 10902155, total: 11947817, irr: "6.50%", death: 11947817, gIrr: "0.99%" },
+60:  { premium: 0, guaranteed: 542700, reversionary: 524108, terminal: 11657618, total: 12724425, irr: "6.50%", death: 12724425, gIrr: "1.00%" },
+61:  { premium: 0, guaranteed: 547800, reversionary: 535140, terminal: 12468573, total: 13551513, irr: "6.50%", death: 13551513, gIrr: "1.00%" },
+62:  { premium: 0, guaranteed: 553500, reversionary: 546261, terminal: 13332600, total: 14432361, irr: "6.50%", death: 14432361, gIrr: "1.00%" },
+63:  { premium: 0, guaranteed: 559200, reversionary: 557472, terminal: 14253791, total: 15370463, irr: "6.50%", death: 15370463, gIrr: "1.00%" },
+64:  { premium: 0, guaranteed: 564600, reversionary: 568772, terminal: 15236174, total: 16369545, irr: "6.50%", death: 16369545, gIrr: "1.00%" },
+65:  { premium: 0, guaranteed: 570000, reversionary: 580161, terminal: 16283403, total: 17433564, irr: "6.50%", death: 17433564, gIrr: "1.00%" },
+66:  { premium: 0, guaranteed: 576000, reversionary: 591642, terminal: 17399103, total: 18566745, irr: "6.50%", death: 18566745, gIrr: "1.00%" },
+67:  { premium: 0, guaranteed: 581700, reversionary: 603216, terminal: 18588668, total: 19773584, irr: "6.50%", death: 19773584, gIrr: "1.00%" },
+68:  { premium: 0, guaranteed: 587400, reversionary: 614882, terminal: 19856585, total: 21058866, irr: "6.50%", death: 21058866, gIrr: "1.00%" },
+69:  { premium: 0, guaranteed: 593400, reversionary: 626640, terminal: 21207654, total: 22427694, irr: "6.50%", death: 22427694, gIrr: "1.00%" },
+70:  { premium: 0, guaranteed: 599400, reversionary: 638493, terminal: 22647600, total: 23885493, irr: "6.50%", death: 23885493, gIrr: "1.00%" },
+71:  { premium: 0, guaranteed: 605400, reversionary: 650442, terminal: 24182210, total: 25438052, irr: "6.50%", death: 25438052, gIrr: "1.00%" },
+72:  { premium: 0, guaranteed: 611400, reversionary: 662486, terminal: 25817639, total: 27091524, irr: "6.50%", death: 27091524, gIrr: "1.00%" },
+73:  { premium: 0, guaranteed: 617700, reversionary: 674625, terminal: 27560150, total: 28852475, irr: "6.50%", death: 28852475, gIrr: "1.00%" },
+74:  { premium: 0, guaranteed: 623700, reversionary: 686862, terminal: 29417324, total: 30727886, irr: "6.50%", death: 30727886, gIrr: "1.00%" },
+75:  { premium: 0, guaranteed: 629700, reversionary: 699197, terminal: 31396302, total: 32725199, irr: "6.50%", death: 32725199, gIrr: "1.00%" },
+76:  { premium: 0, guaranteed: 636300, reversionary: 711630, terminal: 33504405, total: 34852335, irr: "6.50%", death: 34852335, gIrr: "1.00%" },
+77:  { premium: 0, guaranteed: 642600, reversionary: 724164, terminal: 35750975, total: 37117739, irr: "6.50%", death: 37117739, gIrr: "1.00%" },
+78:  { premium: 0, guaranteed: 648900, reversionary: 736797, terminal: 38144693, total: 39530390, irr: "6.50%", death: 39530390, gIrr: "1.00%" },
+79:  { premium: 0, guaranteed: 655500, reversionary: 749531, terminal: 40694835, total: 42099866, irr: "6.50%", death: 42099866, gIrr: "1.00%" },
+80:  { premium: 0, guaranteed: 662100, reversionary: 762368, terminal: 43411889, total: 44836356, irr: "6.50%", death: 44836356, gIrr: "1.00%" },
+81:  { premium: 0, guaranteed: 668400, reversionary: 775307, terminal: 46307015, total: 47750721, irr: "6.50%", death: 47750721, gIrr: "1.00%" },
+82:  { premium: 0, guaranteed: 675300, reversionary: 788349, terminal: 49390868, total: 50854517, irr: "6.50%", death: 50854517, gIrr: "1.00%" },
+83:  { premium: 0, guaranteed: 682200, reversionary: 801495, terminal: 52676367, total: 54160062, irr: "6.50%", death: 54160062, gIrr: "1.00%" },
+84:  { premium: 0, guaranteed: 688800, reversionary: 814748, terminal: 56176917, total: 57680465, irr: "6.50%", death: 57680465, gIrr: "1.00%" },
+85:  { premium: 0, guaranteed: 696000, reversionary: 828105, terminal: 59905590, total: 61429695, irr: "6.50%", death: 61429695, gIrr: "1.00%" },
+86:  { premium: 0, guaranteed: 702600, reversionary: 841571, terminal: 63878456, total: 65422626, irr: "6.50%", death: 65422626, gIrr: "1.00%" },
+87:  { premium: 0, guaranteed: 709800, reversionary: 855143, terminal: 68110155, total: 69675098, irr: "6.50%", death: 69675098, gIrr: "1.00%" },
+88:  { premium: 0, guaranteed: 717000, reversionary: 868824, terminal: 72618153, total: 74203977, irr: "6.50%", death: 74203977, gIrr: "1.00%" },
+89:  { premium: 0, guaranteed: 723900, reversionary: 882615, terminal: 77420720, total: 79027235, irr: "6.50%", death: 79027235, gIrr: "1.00%" },
+90:  { premium: 0, guaranteed: 731100, reversionary: 943701, terminal: 82489205, total: 84164006, irr: "6.50%", death: 84164006, gIrr: "1.00%" }
+        };
+
+        // 精算插值，自动补充 1 到 90 年的全量过渡账目
+        const years = [];
+        const dataGuaranteed = [];
+        const dataReversionary = [];
+        const dataTerminal = [];
+        const dataTotal = [];
+        const dataCompound3 = [];
+        const dataLumpCompound3 = [];
+        const dataFullObject = {};
+
+        // 3% 年化复利计算逻辑
+        let compoundBal = 0;
+        const premiumAtYear1 = 150000;
+        const premiumAtYear2 = 150000;
+        const lumpSumActualPayable = 261021;
+
+        const landmarksKeys = Object.keys(DB).map(Number).sort((a,b)=>a-b);
+
+        for (let y = 1; y <= 90; y++) {
+            years.push(y);
+            
+            let currentPremiumIn = 0;
+            if (y === 1) currentPremiumIn = premiumAtYear1;
+            else if (y === 2) currentPremiumIn = premiumAtYear2;
+            
+            // 年金滚存公式 (本金 + 上年累计) * 1.03 复合累积
+            compoundBal = (compoundBal + currentPremiumIn) * 1.03;
+            dataCompound3.push(Math.round(compoundBal));
+
+            let item = {};
+            if (DB[y]) {
+                item = DB[y];
+            } else {
+                const prevY = Math.max(...landmarksKeys.filter(k => k < y));
+                const nextY = Math.min(...landmarksKeys.filter(k => k > y));
+                
+                const pVal = DB[prevY];
+                const nVal = DB[nextY];
+                const weight = (y - prevY) / (nextY - prevY);
+
+                const guaranteed = Math.round(pVal.guaranteed + (nVal.guaranteed - pVal.guaranteed) * weight);
+                const reversionary = Math.round(pVal.reversionary + (nVal.reversionary - pVal.reversionary) * weight);
+                const terminal = Math.round(pVal.terminal + (nVal.terminal - pVal.terminal) * weight);
+                const total = guaranteed + reversionary + terminal;
+                const death = Math.round(pVal.death + (nVal.death - pVal.death) * weight);
+
+                item = {
+                    premium: 0,
+                    guaranteed,
+                    reversionary,
+                    terminal,
+                    total,
+                    irr: nVal.irr !== "—" ? nVal.irr : pVal.irr,
+                    death,
+                    gIrr: nVal.gIrr !== "—" ? nVal.gIrr : pVal.gIrr
+                };
+            }
+            dataGuaranteed.push(item.guaranteed);
+            dataReversionary.push(item.reversionary);
+            dataTerminal.push(item.terminal);
+            dataTotal.push(item.total);
+            dataLumpCompound3.push(Math.round(lumpSumActualPayable * Math.pow(1.03, y)));
+            dataFullObject[y] = { ...item, compound: Math.round(compoundBal), lumpCompound: Math.round(lumpSumActualPayable * Math.pow(1.03, y)) };
+        }
+
+        // 全局图表状态与配置
+        let mainChart;
+        let lumpSumChart;
+        let activeZoomRange = 90;
+        let activeLumpZoomRange = 90;
+        let activeScaleType = 'linear'; // 默认线性
+        let activeLumpScaleType = 'linear'; // 一次性实缴图默认线性
+
+        // 页面入口初始化
+        window.onload = function() {
+            renderChart();
+            renderLumpSumChart();
+            updateDetailPanel(40); // 默认展示第40年养老期
+        }
+
+        // 绘制图表：保单价值构成堆叠面积图 + 预期总值顶部线 + 3%复利对照线
+        function renderChart() {
+            const ctx = document.getElementById('yieldChart').getContext('2d');
+            const series = getCompositionSeries(activeZoomRange, dataCompound3);
+
+            mainChart = new Chart(ctx, {
+                type: 'line',
+                data: {
+                    labels: series.labels,
+                    datasets: createCompositionDatasets(series, '3% 复利对标资产值', '#a855f7')
+                },
+                options: getCompositionChartOptions(activeScaleType, 'rgba(251, 191, 36, 0.2)')
+            });
+        }
+
+        function fmtUsd(num) {
+            return new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 }).format(num);
+        }
+
+        function formatYAxisDollar(value) {
+            if (value >= 1000000) return '$' + (value / 1000000).toFixed(1) + 'M';
+            if (value >= 1000) return '$' + (value / 1000).toFixed(0) + 'K';
+            return '$' + value;
+        }
+
+        function getCompositionSeries(range, compoundData) {
+            const labels = years.slice(0, range);
+            const guaranteed = dataGuaranteed.slice(0, range);
+            const reversionary = dataReversionary.slice(0, range);
+            const terminal = dataTerminal.slice(0, range);
+            const total = dataTotal.slice(0, range);
+            const compound = compoundData.slice(0, range);
+
+            return {
+                labels,
+                guaranteed,
+                reversionary,
+                terminal,
+                total,
+                compound,
+                reversionaryCumulative: guaranteed.map((v, i) => v + reversionary[i]),
+                terminalCumulative: total.slice()
+            };
+        }
+
+        function createCompositionDatasets(series, compoundLabel, compoundColor) {
+            return [
+                {
+                    label: '保证现金价值',
+                    tooltipLabel: '保证现金价值',
+                    componentKey: 'guaranteed',
+                    data: series.guaranteed,
+                    borderColor: '#14b8a6',
+                    backgroundColor: 'rgba(20, 184, 166, 0.24)',
+                    borderWidth: 1.8,
+                    fill: 'origin',
+                    tension: 0.25,
+                    pointRadius: 0,
+                    pointHoverRadius: 5,
+                    pointBackgroundColor: '#14b8a6',
+                    order: 5
+                },
+                {
+                    label: '归原红利现价（非保证）',
+                    tooltipLabel: '归原红利现价（非保证）',
+                    componentKey: 'reversionary',
+                    data: series.reversionaryCumulative,
+                    borderColor: '#eab308',
+                    backgroundColor: 'rgba(234, 179, 8, 0.22)',
+                    borderWidth: 1.6,
+                    fill: '-1',
+                    tension: 0.25,
+                    pointRadius: 0,
+                    pointHoverRadius: 5,
+                    pointBackgroundColor: '#eab308',
+                    order: 4
+                },
+                {
+                    label: '终期红利现价（非保证）',
+                    tooltipLabel: '终期红利现价（非保证）',
+                    componentKey: 'terminal',
+                    data: series.terminalCumulative,
+                    borderColor: '#f97316',
+                    backgroundColor: 'rgba(249, 115, 22, 0.24)',
+                    borderWidth: 1.5,
+                    fill: '-1',
+                    tension: 0.25,
+                    pointRadius: 0,
+                    pointHoverRadius: 5,
+                    pointBackgroundColor: '#f97316',
+                    order: 3
+                },
+                {
+                    label: '预期退保总价值（顶部边界）',
+                    tooltipLabel: '预期退保总价值',
+                    componentKey: 'total',
+                    data: series.total,
+                    borderColor: '#fbbf24',
+                    backgroundColor: 'transparent',
+                    borderWidth: 3,
+                    fill: false,
+                    tension: 0.25,
+                    pointRadius: 0,
+                    pointHoverRadius: 6,
+                    pointBackgroundColor: '#fbbf24',
+                    order: 1
+                },
+                {
+                    label: compoundLabel,
+                    tooltipLabel: compoundLabel,
+                    componentKey: 'compound',
+                    data: series.compound,
+                    borderColor: compoundColor,
+                    borderDash: [6, 5],
+                    backgroundColor: 'transparent',
+                    borderWidth: 2.5,
+                    fill: false,
+                    tension: 0.2,
+                    pointRadius: 0,
+                    pointHoverRadius: 6,
+                    pointBackgroundColor: compoundColor,
+                    order: 0
+                }
+            ];
+        }
+
+        function compositionTooltipLabel(context) {
+            const idx = context.dataIndex;
+            const key = context.dataset.componentKey;
+            let value = context.parsed.y;
+
+            if (key === 'guaranteed') value = dataGuaranteed[idx];
+            if (key === 'reversionary') value = dataReversionary[idx];
+            if (key === 'terminal') value = dataTerminal[idx];
+            if (key === 'total') value = dataTotal[idx];
+
+            return (context.dataset.tooltipLabel || context.dataset.label || '') + ': ' + fmtUsd(value);
+        }
+
+        function compositionTooltipAfterBody(items) {
+            if (!items.length) return '';
+            const idx = items[0].dataIndex;
+            const total = dataTotal[idx];
+            const guaranteed = dataGuaranteed[idx];
+            const reversionary = dataReversionary[idx];
+            const terminal = dataTerminal[idx];
+            const compoundItem = items.find(item => item.dataset && item.dataset.componentKey === 'compound');
+            const compoundValue = compoundItem ? compoundItem.parsed.y : null;
+            const terminalPct = total > 0 ? (terminal / total * 100).toFixed(1) : '0.0';
+            const guaranteedPct = total > 0 ? (guaranteed / total * 100).toFixed(1) : '0.0';
+            const lines = [
+                '构成校验：三项合计 = ' + fmtUsd(guaranteed + reversionary + terminal),
+                '保证现金价值占比：' + guaranteedPct + '%；终期红利占比：' + terminalPct + '%'
+            ];
+            if (compoundValue !== null) lines.push('预期总值 - 3%复利：' + fmtUsd(total - compoundValue));
+            return lines;
+        }
+
+        function getCompositionChartOptions(scaleType, tooltipBorderColor) {
+            return {
+                responsive: true,
+                maintainAspectRatio: false,
+                interaction: {
+                    mode: 'index',
+                    intersect: false,
+                },
+                plugins: {
+                    legend: {
+                        display: true,
+                        labels: {
+                            color: '#cbd5e1',
+                            boxWidth: 10,
+                            boxHeight: 10,
+                            usePointStyle: true,
+                            pointStyle: 'circle',
+                            font: { size: 11 }
+                        }
+                    },
+                    tooltip: {
+                        backgroundColor: 'rgba(15, 23, 42, 0.95)',
+                        titleColor: '#fff',
+                        bodyColor: '#cbd5e1',
+                        borderColor: tooltipBorderColor,
+                        borderWidth: 1,
+                        padding: 12,
+                        cornerRadius: 12,
+                        titleFont: { size: 13, weight: 'bold' },
+                        bodyFont: { size: 12 },
+                        callbacks: {
+                            label: compositionTooltipLabel,
+                            afterBody: compositionTooltipAfterBody
+                        }
+                    }
+                },
+                scales: {
+                    x: {
+                        grid: { color: 'rgba(51, 65, 85, 0.15)' },
+                        ticks: {
+                            color: '#94a3b8',
+                            font: { size: 10 },
+                            callback: function(value, index) { return 'Y' + (index + 1); }
+                        }
+                    },
+                    y: {
+                        type: scaleType,
+                        min: scaleType === 'logarithmic' ? 10000 : 0,
+                        grid: { color: 'rgba(51, 65, 85, 0.15)' },
+                        ticks: {
+                            color: '#94a3b8',
+                            font: { size: 10 },
+                            callback: formatYAxisDollar
+                        }
+                    }
+                }
+            };
+        }
+
+        function updateCompositionChartData(chart, range, compoundData) {
+            const series = getCompositionSeries(range, compoundData);
+            chart.data.labels = series.labels;
+            chart.data.datasets[0].data = series.guaranteed;
+            chart.data.datasets[1].data = series.reversionaryCumulative;
+            chart.data.datasets[2].data = series.terminalCumulative;
+            chart.data.datasets[3].data = series.total;
+            chart.data.datasets[4].data = series.compound;
+        }
+
+        // 绘制一次性实缴口径对比图
+        function renderLumpSumChart() {
+            const ctx = document.getElementById('lumpSumChart').getContext('2d');
+            const series = getCompositionSeries(activeLumpZoomRange, dataLumpCompound3);
+
+            lumpSumChart = new Chart(ctx, {
+                type: 'line',
+                data: {
+                    labels: series.labels,
+                    datasets: createCompositionDatasets(series, '$261,021 按3%复利滚存', '#a855f7')
+                },
+                options: getCompositionChartOptions(activeLumpScaleType, 'rgba(168, 85, 247, 0.25)')
+            });
+        }
+
+        function setLumpChartScale(scaleType) {
+            activeLumpScaleType = scaleType;
+            const btnLinear = document.getElementById('btn-lump-scale-linear');
+            const btnLog = document.getElementById('btn-lump-scale-log');
+
+            if (scaleType === 'logarithmic') {
+                btnLog.className = "px-2.5 py-1.5 rounded-md bg-purple-500 text-white font-medium transition-all";
+                btnLinear.className = "px-2.5 py-1.5 rounded-md text-slate-400 hover:text-white transition-colors";
+            } else {
+                btnLinear.className = "px-2.5 py-1.5 rounded-md bg-purple-500 text-white font-medium transition-all";
+                btnLog.className = "px-2.5 py-1.5 rounded-md text-slate-400 hover:text-white transition-colors";
+            }
+
+            lumpSumChart.options.scales.y.type = scaleType;
+            lumpSumChart.options.scales.y.min = scaleType === 'logarithmic' ? 10000 : 0;
+            lumpSumChart.update();
+        }
+
+        function setLumpZoomRange(range) {
+            activeLumpZoomRange = range;
+
+            ['10', '20', '30', '60', '90'].forEach(r => {
+                const btn = document.getElementById(`btn-lump-zoom-${r}`);
+                if (parseInt(r) === range) {
+                    btn.className = "px-2.5 py-1.5 rounded-md bg-slate-800 text-slate-200 font-medium transition-all";
+                } else {
+                    btn.className = "px-2.5 py-1.5 rounded-md text-slate-400 hover:text-white transition-colors";
+                }
+            });
+
+            updateCompositionChartData(lumpSumChart, range, dataLumpCompound3);
+            lumpSumChart.update();
+        }
+
+        // 切换对数刻度和线性刻度
+        function setChartScale(scaleType) {
+            activeScaleType = scaleType;
+            const btnLinear = document.getElementById('btn-scale-linear');
+            const btnLog = document.getElementById('btn-scale-log');
+            
+            if (scaleType === 'logarithmic') {
+                btnLog.className = "px-2.5 py-1.5 rounded-md bg-amber-500 text-slate-950 font-medium transition-all";
+                btnLinear.className = "px-2.5 py-1.5 rounded-md text-slate-400 hover:text-white transition-colors";
+            } else {
+                btnLinear.className = "px-2.5 py-1.5 rounded-md bg-amber-500 text-slate-950 font-medium transition-all";
+                btnLog.className = "px-2.5 py-1.5 rounded-md text-slate-400 hover:text-white transition-colors";
+            }
+
+            mainChart.options.scales.y.type = scaleType;
+            mainChart.options.scales.y.min = scaleType === 'logarithmic' ? 10000 : 0;
+            mainChart.update();
+        }
+
+        // 修改年份范围缩放
+        function setZoomRange(range) {
+            activeZoomRange = range;
+            ['10', '20', '30', '60', '90'].forEach(r => {
+                const btn = document.getElementById(`btn-zoom-${r}`);
+                if (parseInt(r) === range) {
+                    btn.className = "px-2.5 py-1.5 rounded-md bg-slate-800 text-slate-200 font-medium transition-all";
+                } else {
+                    btn.className = "px-2.5 py-1.5 rounded-md text-slate-400 hover:text-white transition-colors";
+                }
+            });
+
+            updateCompositionChartData(mainChart, range, dataCompound3);
+            mainChart.update();
+        }
+
+        // 拖动条及数值联动逻辑
+        function onYearSliderChange(val) {
+            document.getElementById('input-year').value = val;
+            updateDetailPanel(parseInt(val));
+        }
+
+        function onYearInputChange(val) {
+            let yearVal = parseInt(val);
+            if (isNaN(yearVal) || yearVal < 1) yearVal = 1;
+            if (yearVal > 90) yearVal = 90;
+            
+            document.getElementById('slider-year').value = yearVal;
+            updateDetailPanel(yearVal);
+        }
+
+        // 单年价值明细更新
+        function updateDetailPanel(year) {
+            const data = dataFullObject[year];
+            if (!data) return;
+
+            const fmt = (num) => new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 }).format(num);
+
+            const total = data.total;
+            const pctGuaranteed = total > 0 ? (data.guaranteed / total * 100).toFixed(1) : 0;
+            const pctReversionary = total > 0 ? (data.reversionary / total * 100).toFixed(1) : 0;
+            const pctTerminal = total > 0 ? (data.terminal / total * 100).toFixed(1) : 0;
+
+            document.getElementById('txt-guaranteed').innerText = fmt(data.guaranteed);
+            document.getElementById('pct-guaranteed').innerText = `(${pctGuaranteed}%)`;
+            
+            document.getElementById('txt-reversionary').innerText = fmt(data.reversionary);
+            document.getElementById('pct-reversionary').innerText = `(${pctReversionary}%)`;
+
+            document.getElementById('txt-terminal').innerText = fmt(data.terminal);
+            document.getElementById('pct-terminal').innerText = `(${pctTerminal}%)`;
+
+            document.getElementById('bar-guaranteed').style.width = `${pctGuaranteed}%`;
+            document.getElementById('bar-reversionary').style.width = `${pctReversionary}%`;
+            document.getElementById('bar-terminal').style.width = `${pctTerminal}%`;
+
+            const totalPremium = 300000;
+            const multiplierPrem = (total / totalPremium).toFixed(2);
+            document.getElementById('compare-premium').innerText = `${multiplierPrem} 倍`;
+
+            const multiplierCompound = (total / data.compound).toFixed(2);
+            document.getElementById('compare-compound').innerText = `${multiplierCompound} 倍`;
+            document.getElementById('txt-compound-val').innerText = fmt(data.compound);
+        }
+    </script>
+</body>
+</html>
